@@ -1,0 +1,115 @@
+{
+  "name": "みーたんのネオンレコード",
+  "songs": [
+    {
+      "id": "1462624394126170",
+      "title": "Rhythm of Neon Lights",
+      "hook": "Don't stop the rhythm of the neon lights",
+      "mood": "ラップと女性ボーカルが交差する90年代ユーロダンス",
+      "date": "2026-11-27",
+      "duration": 166,
+      "file": "songs/1462624394126170.mp3",
+      "hue": 350
+    },
+    {
+      "id": "1462620475777847",
+      "title": "Neon Slide",
+      "hook": "Neon slide across the night",
+      "mood": "夜のハイウェイを爆走するユーロビート調ナンバー",
+      "date": "2026-11-27",
+      "duration": 177,
+      "file": "songs/1462620475777847.mp3",
+      "hue": 200
+    },
+    {
+      "id": "1462616418534676",
+      "title": "Neon Kinetic Overdrive",
+      "hook": "It's the neon kinetic overdrive",
+      "mood": "宇宙的な広がりと疾走感あるエレクトロポップ",
+      "date": "2026-11-27",
+      "duration": 180,
+      "file": "songs/1462616418534676.mp3",
+      "hue": 320
+    },
+    {
+      "id": "1436452570079965",
+      "title": "Neon Sky",
+      "hook": "Take me higher to the neon sky",
+      "mood": "ネオンの夜空へ駆け上がる高揚感あふれるダンスナンバー",
+      "date": "2026-10-21",
+      "duration": 155,
+      "file": "songs/1436452570079965.mp3",
+      "hue": 190
+    },
+    {
+      "id": "1436450566841022",
+      "title": "Boom Bada Beat",
+      "hook": "Bada-bada, boom-bada-beat",
+      "mood": "クセになる擬音フックが響くエネルギッシュなクラブトラック",
+      "date": "2026-10-21",
+      "duration": 156,
+      "file": "songs/1436450566841022.mp3",
+      "hue": 15
+    },
+    {
+      "id": "1436447528838287",
+      "title": "Speed of Light",
+      "hook": "Moving at the speed of light",
+      "mood": "光速の疾走感で限界を突破するハイテンションなエレクトロポップ",
+      "date": "2026-10-21",
+      "duration": 150,
+      "file": "songs/1436447528838287.mp3",
+      "hue": 250
+    },
+    {
+      "id": "1436444613493861",
+      "title": "Neon Speedway",
+      "hook": "Neon speedway, feel the fire",
+      "mood": "真夜中のハイウェイを熱く駆け抜ける爽快なユーロビート調",
+      "date": "2026-10-21",
+      "duration": 178,
+      "file": "songs/1436444613493861.mp3",
+      "hue": 340
+    },
+    {
+      "id": "1436441639961703",
+      "title": "Neon Kinetic",
+      "hook": "Neon kinetic, feel the electric",
+      "mood": "電気のパルスが全身を駆け巡るダンサブルなシンセポップ",
+      "date": "2026-10-21",
+      "duration": 177,
+      "file": "songs/1436441639961703.mp3",
+      "hue": 170
+    },
+    {
+      "id": "1436440077681782",
+      "title": "Neon Horizon",
+      "hook": "Into the neon horizon we run",
+      "mood": "光と音になって地平線へ突き進む爽快なダンスアンセム",
+      "date": "2026-10-21",
+      "duration": 182,
+      "file": "songs/1436440077681782.mp3",
+      "hue": 30
+    },
+    {
+      "id": "1434859794728055",
+      "title": "Rising Higher",
+      "hook": "D-D-E, we're rising higher",
+      "mood": "未来へ向かって力強く前進する高揚感あるポップチューン",
+      "date": "2026-10-19",
+      "duration": 174,
+      "file": "songs/1434859794728055.mp3",
+      "hue": 215
+    },
+    {
+      "id": "1434761374426231",
+      "title": "Jump to the Beat",
+      "hook": "Jump to the beat, feel the heat",
+      "mood": "ピコピコ音がかわいいアーケードゲーム風ポップ",
+      "date": "2026-10-19",
+      "duration": 147,
+      "file": "songs/1434761374426231.mp3",
+      "hue": 60
+    }
+  ]
+}
