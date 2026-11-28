@@ -1,0 +1,46 @@
+name: publish-site
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: Download URL of site.tgz (files to add/overwrite on gh-pages)
+        required: true
+      sha256:
+        description: Expected sha256 of site.tgz
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Download bundle
+        env:
+          SITE_URL: ${{ inputs.url }}
+          SITE_SHA: ${{ inputs.sha256 }}
+        run: |
+          curl -fsSL -o /tmp/site.tgz "$SITE_URL"
+          echo "$SITE_SHA  /tmp/site.tgz" | sha256sum -c -
+      - name: Switch to gh-pages
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin gh-pages; then
+            git checkout -B gh-pages origin/gh-pages
+          else
+            git checkout --orphan gh-pages
+            git rm -rfq . || true
+          fi
+      - name: Extract (only overwrites files included in the bundle; songs.json edits from 管理モード are kept unless bundled)
+        run: |
+          tar -xzf /tmp/site.tgz -C .
+          touch .nojekyll
+          git add -A
+          git commit -m "Publish site" || echo "nothing to commit"
+          git push origin gh-pages
