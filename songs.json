@@ -2,6 +2,16 @@
   "name": "みーたんのネオンレコード",
   "songs": [
     {
+      "id": "1467753707013359",
+      "title": "Break of Sun",
+      "hook": "La-ee-la-la, la-ee-la",
+      "mood": "ラーイーラーの歌声と男性の煽りが響く、ビッグルーム系ユーロダンス",
+      "date": "2026-12-05",
+      "duration": 181,
+      "file": "songs/1467753707013359.mp3",
+      "hue": 40
+    },
+    {
       "id": "1462624394126170",
       "title": "Rhythm of Neon Lights",
       "hook": "Don't stop the rhythm of the neon lights",
