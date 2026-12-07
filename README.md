@@ -6,12 +6,13 @@ Migooで作った曲のライブラリ。
 
 ## Androidアプリ（最新版）
 
-- **v1.5**（2026-12-05）— スマホの中のフォルダから曲を追加できる版（「スマホの曲」タブ）
-- ダウンロード：https://github.com/hhoshizora-usagi/neon-records/raw/gh-pages/neon-records-v1.5.apk
+- **v1.6**（2026-12-07）— 通知・スマートウォッチ・再生バーに、曲のファイルに入っている本当の歌手名を出す版（ないときは空欄）
+- ダウンロード：https://github.com/hhoshizora-usagi/neon-records/raw/gh-pages/neon-records-v1.6.apk
 - 前と同じ署名なので、今のアプリを消さずに上からインストールできます。
-- アプリの中の一番下に「アプリ v1.5」のように、入っている版が出ます。
+- アプリの中の一番下に「アプリ v1.6」のように、入っている版が出ます。
 
 ### これまでの版
+- v1.5 — スマホの中のフォルダから曲を追加（「スマホの曲」タブ）
 - v1.4 — 画面を消していてもおやすみタイマーが時間どおりに止まる
 - v1.3 — おやすみタイマー、スマートウォッチ操作の改良
 
@@ -31,4 +32,4 @@ Migooで作った曲のライブラリ。
 - `index.html` — アプリ本体
 - `songs.json` — 曲リスト
 - `songs/` — 曲ファイル
-- `neon-records-v1.5.apk` — Androidアプリ
+- `neon-records-v1.6.apk` — Androidアプリ
