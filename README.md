@@ -6,12 +6,13 @@ Migooで作った曲のライブラリ。
 
 ## Androidアプリ（最新版）
 
-- **v1.8**（2026-12-07）— NAS・パソコンの共有フォルダ（SMB）の曲と動画を再生／GitHub・スマホ・NASをまとめてさがす横断検索
-- ダウンロード：https://github.com/hhoshizora-usagi/neon-records/raw/gh-pages/neon-records-v1.8.apk
+- **v1.9**（2026-12-07）— NASの曲・動画をスマホにキャッシュしながら再生（つっかえ解消・一度見たものはNASなしでも再生・キャッシュを消すボタン）
+- ダウンロード：https://github.com/hhoshizora-usagi/neon-records/raw/gh-pages/neon-records-v1.9.apk
 - 前と同じ署名なので、今のアプリを消さずに上からインストールできます。
-- アプリの中の一番下に「アプリ v1.8」のように、入っている版が出ます。
+- アプリの中の一番下に「アプリ v1.9」のように、入っている版が出ます。
 
 ### これまでの版
+- v1.8 — NAS・共有フォルダ（SMB）の曲と動画、GitHub・スマホ・NASの横断検索
 - v1.7 — スマホのフォルダの動画も再生（全画面・向きを自動で合わせる）
 - v1.6 — 通知・スマートウォッチ・再生バーに本当の歌手名
 - v1.5 — スマホの中のフォルダから曲を追加
@@ -35,4 +36,4 @@ Migooで作った曲のライブラリ。
 - `index.html` — アプリ本体
 - `songs.json` — 曲リスト
 - `songs/` — 曲ファイル
-- `neon-records-v1.8.apk` — Androidアプリ
+- `neon-records-v1.9.apk` — Androidアプリ
